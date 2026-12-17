@@ -1,0 +1,13 @@
+{
+  "name": "SKATE-3 Multiplayer",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm install",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "SKATE-3 game server",
+      "onAutoForward": "openBrowser",
+      "visibility": "private"
+    }
+  }
+}
