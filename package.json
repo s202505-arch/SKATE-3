@@ -1,0 +1,17 @@
+{
+  "name": "skate-3-codespaces-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Codespaces web server and WebSocket relay for SKATE-3",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
